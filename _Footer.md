@@ -1,1 +1,1 @@
-This is my footer
+&copy; 2026 Karen Buckmire
