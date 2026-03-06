@@ -7,6 +7,26 @@ Welcome to the **karen_vcc_3 Wiki**.
 This project documents the design, setup, and use of a **robot vacuum cleaner designed specifically for swimming pool cleaning**. The robot automates the removal of debris, dirt, and algae from pool floors and walls, helping maintain clean water with minimal manual effort.
 
 This wiki provides instructions on installation, operation, contribution guidelines, and project credits.
+```mermaid
+graph TD
+
+A[Power Supply / Battery] --> B[Control System / Microcontroller]
+
+B --> C[Navigation Sensors]
+B --> D[Water Pump System]
+B --> E[Drive Motors]
+
+C --> F[Obstacle Detection]
+C --> G[Pool Wall Detection]
+
+E --> H[Wheels / Tracks]
+D --> I[Debris Intake]
+
+I --> J[Filter System]
+J --> K[Clean Water Output]
+
+H --> L[Movement Across Pool Floor]
+```
 
 
 # Description
