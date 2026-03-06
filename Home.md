@@ -104,9 +104,7 @@ Example command to start the system:
 run-cleaning-system
 ```
 
-For license information, see the project license file:
 
-➡️ **[[View the License](https://chatgpt.com/blob/main/LICENSE)](../blob/main/LICENSE)**
 
 ---
 
