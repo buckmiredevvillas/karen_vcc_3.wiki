@@ -104,6 +104,11 @@ Example command to start the system:
 run-cleaning-system
 ```
 
+## License
+
+Distributed under the MIT License.  
+See the [LICENSE](../blob/main/LICENSE) file for details.
+
 
 
 ---
